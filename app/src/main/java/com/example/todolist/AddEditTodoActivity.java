@@ -99,6 +99,7 @@ public class AddEditTodoActivity extends AppCompatActivity {
                 updateDateTimeButton();
             } catch (Exception e) {
                 e.printStackTrace();
+
             }
         }
     }
@@ -178,7 +179,7 @@ public class AddEditTodoActivity extends AppCompatActivity {
             // 取消旧的通知并设置新的通知
             NotificationUtils.cancelNotification(this, todoId);
             NotificationUtils.setNotificationForTodo(this, todo);
-            Toast.makeText(this, "事项已更新", Toast.LENGTH_SHORT).show();
+            Toast.makeText(this, "事项已经更新", Toast.LENGTH_SHORT).show();
         } else {
             // 添加新事项
             long id = dbHelper.addTodo(todo);
