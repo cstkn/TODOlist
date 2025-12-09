@@ -11,35 +11,9 @@
 - **现代界面**：采用 Material Design 设计，支持亮色主题，交互流畅。
 
 ## 📸 应用截图
-（请在此处添加应用截图，例如：）
-> `screenshots/main_activity.png` - 主界面列表
-> `screenshots/add_edit_activity.png` - 添加/编辑界面
-> `screenshots/notification.png` - 通知提醒
 
-## 🛠 技术架构
+![首页截图](img.png)
 
-### 系统架构图
-```mermaid
-graph TD
-    subgraph UI层
-        A[MainActivity] -->|启动| B[AddEditTodoActivity];
-    end
-    subgraph 数据层
-        C[TodoDatabaseHelper SQLite];
-        D[TodoItem 数据模型];
-    end
-    subgraph 逻辑层
-        E[TodoAdapter 列表适配器];
-        F[TodoNotificationReceiver 广播接收器];
-    end
-    
-    A -- 绑定与交互 --> E;
-    E -- 增删改查 --> C;
-    C -- 存储/读取 --> D;
-    B -- 保存/加载数据 --> C;
-    C -- 设置/取消提醒 --> F;
-    F -- 触发 --> G[系统通知服务];
-```
 
 ### 关键技术栈
 - **语言**：Java
