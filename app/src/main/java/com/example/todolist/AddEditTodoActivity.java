@@ -31,6 +31,7 @@ public class AddEditTodoActivity extends AppCompatActivity {
     private boolean isEditMode = false;
     private int todoId = -1;
 
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
